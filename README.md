@@ -141,7 +141,7 @@
             border-radius: 15px;
             border: 1px solid #286047;
         }
-
+<label for="detalles">Detalles adicionales:</label>
         .tarjeta h3 {
             color: #f4c95d;
             margin-bottom: 15px;
@@ -518,7 +518,46 @@
             name="detalles"
             placeholder="Colores, diseños, ejemplos de páginas que te gustan..."
         ></textarea>
+<h3 style="color:#f4c95d; margin-top:30px;">
+    🌐 Conexiones para tu página web
+</h3>
 
+<p class="nota-form">
+    Si tienes redes sociales o un negocio con ubicación física,
+    comparte los enlaces para poder integrarlos en tu página.
+</p>
+
+<label for="facebook">Enlace de Facebook:</label>
+<input
+    type="url"
+    id="facebook"
+    name="facebook"
+    placeholder="https://facebook.com/tunegocio"
+>
+
+<label for="instagram">Enlace de Instagram:</label>
+<input
+    type="url"
+    id="instagram"
+    name="instagram"
+    placeholder="https://instagram.com/tunegocio"
+>
+
+<label for="maps">Enlace de Google Maps:</label>
+<input
+    type="url"
+    id="maps"
+    name="google_maps"
+    placeholder="Pega aquí el enlace de ubicación de Google Maps"
+>
+
+<label for="ubicacion">Dirección del negocio:</label>
+<input
+    type="text"
+    id="ubicacion"
+    name="ubicacion"
+    placeholder="Ciudad, barrio, calle o dirección del negocio"
+>
         <label for="estilo">
             ¿Qué estilo visual te gustaría?
         </label>
@@ -585,6 +624,14 @@
         </a>
 
     </div>
+<div class="tarjeta">
+    <h3>📍 Conexión con redes y Google Maps</h3>
+    <p>
+        Conectamos tu página web con Facebook e Instagram
+        e integramos Google Maps para que tus clientes
+        puedan encontrar tu negocio fácilmente.
+    </p>
+</div>
 
 </section>
 
